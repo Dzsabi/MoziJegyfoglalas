@@ -145,6 +145,7 @@ namespace MoziJegyfoglalas
             Console.WriteLine("TODO: foglalt/szabad helyek, bevétel és kihasználtság.");
         }
 
+
         // 5. FELADAT – 15 pont
         private static void ElsoSzabadHely()
         {
