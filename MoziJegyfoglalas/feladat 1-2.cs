@@ -74,8 +74,8 @@ namespace MoziJegyfoglalas
                 int ar = HelyAra(helyszam);
                 Console.WriteLine($"{helyszam}. hely: {allapot} - {ar} Ft");
             }
-        
-        Console.WriteLine("TODO: mind a 20 hely száma, O/X állapota és jegyára.");
+
+            Console.WriteLine("TODO: mind a 20 hely száma, O/X állapota és jegyára.");
         }
 
 
@@ -103,21 +103,6 @@ namespace MoziJegyfoglalas
         // 3. FELADAT – 20 pont
         private static void Lemondas()
         {
-            int helyszam = SzamBekeres("Melyik foglalást mondod le? ");
-
-            if (helyszam < 1 || helyszam > 20)
-            {
-                Console.WriteLine("Érvénytelen helyszám!");
-            }
-            else if (!Foglalt[helyszam - 1])
-            {
-                Console.WriteLine("Ez a hely nincs lefoglalva!");
-            }
-            else
-            {
-                Foglalt[helyszam - 1] = false;
-                Console.WriteLine("A foglalás lemondva.");
-            }
             Console.WriteLine("TODO: egy meglévő foglalás lemondása.");
         }
 
