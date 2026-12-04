@@ -148,7 +148,17 @@ namespace MoziJegyfoglalas
         // 5. FELADAT – 15 pont
         private static void ElsoSzabadHely()
         {
-            Console.WriteLine("TODO: a legkisebb számú szabad hely megkeresése.");
+            for (int i = 0; i < 20; i++)
+            {
+                if (!Foglalt[i])
+                {
+                    Console.WriteLine("Az első szabad hely: " + (i + 1));
+                    return;
+                }
+            }
+            Console.WriteLine("Nincs szabad hely.");
+        
+        Console.WriteLine("TODO: a legkisebb számú szabad hely megkeresése.");
         }
     }
 }
