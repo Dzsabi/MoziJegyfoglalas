@@ -74,8 +74,8 @@ namespace MoziJegyfoglalas
                 int ar = HelyAra(helyszam);
                 Console.WriteLine($"{helyszam}. hely: {allapot} - {ar} Ft");
             }
-        
-        Console.WriteLine("TODO: mind a 20 hely száma, O/X állapota és jegyára.");
+
+            Console.WriteLine("TODO: mind a 20 hely száma, O/X állapota és jegyára.");
         }
 
 
@@ -141,8 +141,8 @@ namespace MoziJegyfoglalas
             Console.WriteLine("Szabad helyek: " + szabadDb);
             Console.WriteLine("Bevétel: " + bevetel + " Ft");
             Console.WriteLine("Kihasználtság: " + kihasznaltsag + "%");
-        
-        Console.WriteLine("TODO: foglalt/szabad helyek, bevétel és kihasználtság.");
+
+            Console.WriteLine("TODO: foglalt/szabad helyek, bevétel és kihasználtság.");
         }
 
         // 5. FELADAT – 15 pont
